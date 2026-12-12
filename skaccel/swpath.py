@@ -1,6 +1,6 @@
 """Where STARWAKE is (its c128sim.py, ref.py, gen.py, tests.py): $STARWAKE,
-or the first starwake/ folder found going up from here (this repository
-lives inside the C64AIToolChain one, which holds STARWAKE)."""
+or the first starwake/ folder found going up from here (the one next to
+skaccel/ in this repository)."""
 import os
 import sys
 
