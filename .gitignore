@@ -1,0 +1,8 @@
+*.o
+*.map
+*.lbl
+*.lst
+*.bin
+__pycache__/
+*.mp4
+*.png

@@ -1,0 +1,5 @@
+*.o
+*.map
+*.lbl
+*.bin
+table.inc
