@@ -1,0 +1,12 @@
+arm_64bit=1
+armstub=no-prefetch.bin
+hdmi_group=1
+hdmi_mode=17
+initial_turbo=2
+force_turbo=1
+kernel=kernel_skstream_1mhz.img
+# as sidekick64_rpi3_c128.txt (the C128 profile), with SKSTREAM (client at 1 MHz) as the kernel
+arm_freq=1500
+core_freq=600
+sdram_freq=550
+over_voltage=2

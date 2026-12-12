@@ -168,6 +168,7 @@ class StarwakePi:
     def encode(self, want, out):
         """The commands that make the VDC hold want ({address: byte}), from
         what it holds now (self.shadow), appended to out."""
+        self.addr = None                    # a frame starts by setting the address in full
         if self.known:
             changed = sorted(a for a, b in want.items() if self.shadow[a] != b)
         else:

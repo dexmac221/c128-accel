@@ -13,12 +13,20 @@ VDC_D   = $D601
 SKIN    = $DE00         ; write: the joystick; $DE01: the keys, "next frame"
 SKD     = $DF00         ; read: the stream
 
+.ifndef DEFMODE
+DEFMODE = 0             ; the mode it starts in
+.endif
+.ifndef MHZ2
+MHZ2    = 1             ; 1: the CPU at 2 MHz; 0: at 1 MHz (the bus at its easiest)
+.endif
+
         .export start, mainloop, fend, mode, frames
 
         .zeropage
 mode:   .res 1
 frames: .res 2
 
+.ifndef ROM                     ; (ROM: copied to $2000 by the boot ROM, no stub)
         .segment "LOADADDR"
         .word $1C01
         .segment "EXEHDR"
@@ -26,12 +34,13 @@ frames: .res 2
         .word 10
         .byte $9E, "7181", 0
 @next:  .word 0
+.endif
 
         .code
 start:  sei
         lda #$0E                ; RAM up to $BFFF, KERNAL, I/O
         sta $FF00
-        lda #1                  ; 2 MHz
+        lda #MHZ2               ; 2 MHz (or 1)
         sta $D030
         lda #$7F
         sta $DC0D
@@ -42,6 +51,8 @@ start:  sei
         lda #0
         sta frames
         sta frames+1
+        lda #DEFMODE
+        sta mode
         ldx #25                 ; the VDC: bitmap, no attributes
         lda #$80
         jsr wreg

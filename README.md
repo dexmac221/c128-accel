@@ -8,6 +8,7 @@ granted, so that it can be licensed commercially later.
 | `skbench/` | a bus test cartridge (EasyFlash CRT) for a Sidekick64 on a C128: reads at 1 and 2 MHz, the cartridge's RAM, the speed of sending bytes to the VDC |
 | `starwake/` | STARWAKE, the Elite-style game on the VDC's bitmap (C128 and C64 mode), with its Python reference and C128 model: the first game to be accelerated |
 | `skaccel/` | the accelerator in a model: STARWAKE run by a "Pi" in Python, the C128 only carrying the changed bytes to a timed VDC; benchmark and side-by-side film |
+| `firmware/` | SKSTREAM: a Sidekick64 kernel that plays a recorded flight as the stream, with a C128 boot ROM for the client: the first test on the real machine |
 
 `skaccel` uses STARWAKE's Python reference and C128 model (`ref.py`,
 `gen.py`, `c128sim.py`, `tests.py`); `swpath.py` finds `starwake/` next to
