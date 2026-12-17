@@ -2,7 +2,7 @@
 # SKSTREAM's build environment, in deps/ (not in git): Circle 44.3 with the
 # Sidekick64's settings, its libraries built for a Raspberry Pi 3 in 64-bit
 # mode, and the Sidekick64's firmware in circle/app/sidekick with the
-# "stream" kernel added to its Makefile. Run once; it skips what is there.
+# "stream" and "game" kernels added to its Makefile. Run once; it skips what is there.
 # Needs git, make, python3 and an AArch64 gcc: aarch64-linux-gnu- works
 # (Ubuntu's gcc-aarch64-linux-gnu); PREFIX64=aarch64-none-elf- for ARM's.
 set -e
@@ -30,6 +30,19 @@ cmp -s Config.mk.new Config.mk && rm Config.mk.new || mv Config.mk.new Config.mk
 for d in lib lib/usb lib/input lib/fs lib/sched addon/SDCard addon/fatfs; do
     make -C $d -j8 >"../make_$(echo $d | tr / _).log" 2>&1 || { echo "failed: $d (deps/make_*.log)" >&2; exit 1; }
 done
+# for the Sidekick's own menu kernel (SKMENU): its sound changes to Circle
+# (Circle/modified and Circle/update in its sources), and the libraries the
+# menu links (VCHIQ sound, Linux emulation)
+SKC=../sidekick64/Source/Firmware/Circle
+cmp -s $SKC/modified/vchiqsoundbasedevice.cpp addon/vc4/sound/vchiqsoundbasedevice.cpp || {
+    cp $SKC/modified/vchiqsoundbasedevice.cpp $SKC/modified/vchiqsoundbasedevice.h addon/vc4/sound/
+    cp $SKC/update/hdmisoundbasedevice.cpp lib/
+    cp $SKC/update/hdmisoundbasedevice.h include/circle/
+    make -C lib -j8 >../make_lib.log 2>&1 || { echo "failed: lib (deps/make_lib.log)" >&2; exit 1; }
+}
+for d in addon/linux addon/vc4/vchiq addon/vc4/sound; do
+    make -C $d -j8 >"../make_$(echo $d | tr / _).log" 2>&1 || { echo "failed: $d (deps/make_*.log)" >&2; exit 1; }
+done
 if [ ! -d app/sidekick ]; then
     cp -r ../sidekick64/Source/Firmware app/sidekick
     find app/sidekick \( -name '*.d' -o -name '*.o' \) -delete    # (built on its author's machine)
@@ -40,4 +53,12 @@ t = open(p).read()
 t = t.replace("CFLAGS += -Wno-comment", "ifeq ($(kernel), stream)\nOBJS += kernel_stream.o\nendif\n\nCFLAGS += -Wno-comment", 1)
 open(p, "w").write(t)
 PY
+grep -q 'skmenu.o' app/sidekick/Makefile || sed -i 's/^OBJS += kernel_game.o skgame.o skmaze.o$/OBJS += kernel_game.o skgame.o skmaze.o skmenu.o/' app/sidekick/Makefile
+grep -q 'kernel), game' app/sidekick/Makefile || python3 - <<'PY'
+p = "app/sidekick/Makefile"
+t = open(p).read()
+t = t.replace("CFLAGS += -Wno-comment", "ifeq ($(kernel), game)\nOBJS += kernel_game.o skgame.o skmaze.o skmenu.o skrace.o\nendif\n\nCFLAGS += -Wno-comment", 1)
+open(p, "w").write(t)
+PY
+grep -q 'skrace.o' app/sidekick/Makefile || sed -i 's/^OBJS += kernel_game.o skgame.o skmaze.o skmenu.o$/OBJS += kernel_game.o skgame.o skmaze.o skmenu.o skrace.o/' app/sidekick/Makefile
 echo "deps ready"

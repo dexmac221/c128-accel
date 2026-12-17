@@ -275,10 +275,12 @@ def scr(ch):
     return {"@": 0}.get(ch, ord(ch) if 32 <= ord(ch) < 64 else 32)
 
 
-def decor():
+def decor(pi=False):
     """The still picture round the view, 640x200: the view's frame, the two
     side panels with their labels, the console below with the title and the
-    keys. A numpy array of booleans."""
+    keys. A numpy array of booleans. pi: SKGAME's (the game run by a
+    Sidekick's Raspberry Pi: no transfer timings, F1 switches the view
+    between filled faces and wire)."""
     import numpy as np
     img = np.zeros((200, 640), dtype=bool)
     font = rom_font()
@@ -338,18 +340,21 @@ def decor():
     frame(522, 0, 639, 127, 8)
     text(528, 4, "SYSTEM")
     hline(528, 631, 13)
-    for label, row in (("FPS", 24), ("DRAW", 36), ("DIFF", 48), ("SEND", 60), ("WAIT", 72),
-                       ("BYTES", 84), ("F1", 100), ("F3", 112)):
+    labels = (("FPS", 24), ("DRAW", 36), ("DIFF", 48), ("SEND", 60), ("WAIT", 72),
+              ("BYTES", 84), ("F1", 100), ("F3", 112))
+    if pi:
+        labels = (("FPS", 24), ("PILOT", 36), ("BYTES", 84), ("F1", 100), ("F3", 112))
+    for label, row in labels:
         text(528, row, label)
     hline(528, 631, 94)
     # the console
     frame(0, 132, 639, 199, 8)
     text(24, 146, "STARWAKE", 2, 2)
     text(24, 170, "C128  80 COLUMNS")
-    text(24, 180, "VDC 640X200  2 MHZ")
+    text(24, 180, "SIDEKICK64  PI 3" if pi else "VDC 640X200  2 MHZ")
     vline(208, 140, 191)
     for i, (k, what) in enumerate((("STICK", "FLY"), ("FIRE", "LASER"), ("A  Z", "FASTER  SLOWER"),
-                                   ("F1", "SEND MODE"), ("F3", "HIDDEN LINES"),
+                                   ("F1", "FILL OR WIRE" if pi else "SEND MODE"), ("F3", "HIDDEN LINES"),
                                    ("SPACE", "PAUSE"))):
         x, y = (232, 142 + 16 * i) if i < 3 else (440, 142 + 16 * (i - 3))
         text(x, y, k)
@@ -363,9 +368,9 @@ def decor():
     return img
 
 
-def decor_bytes():
+def decor_bytes(pi=False):
     import numpy as np
-    return bytes(np.packbits(decor(), axis=1).reshape(-1))
+    return bytes(np.packbits(decor(pi), axis=1).reshape(-1))
 
 
 def pack(data):

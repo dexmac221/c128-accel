@@ -1,0 +1,12 @@
+
+=== SKSTREAM diag 2 (2026-12-13), the client at 2 MHz, 1501 frames
+kernel started, SD card ok
+
+=== SKSTREAM diag 2 (2026-12-13), the client at 2 MHz, 1501 frames
+kernel started, SD card ok
+run 1: 54.695 s until the reset
+  ROM reads 16556 (+0 in the other half)
+  stream reads 639915; in the other half 191903, of which 0 alone (an access of their own)
+  $DExx writes 4654 (+282 seen in the other half), reads 0  $DFxx writes 0
+  frames asked 2324, read to their end exactly 0, last frame 823
+  markers: B1 B2 [copy: 0 wrong] B3 C1 C2

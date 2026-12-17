@@ -1,0 +1,192 @@
+
+=== SKGAME 4.1 (2026-12-16), the client at 2 MHz; MENU first
+kernel started, SD card ok
+run 1, MENU: 3.000 s until no ROM read: a C64, or a C128 in C64 mode
+  ROM reads 0 (+0 in the other half)
+  stream reads 0; in the other half 0, of which 0 alone (an access of their own)
+  $DExx writes 0 (+0 seen in the other half), reads 0  $DFxx writes 0
+  frames sent 0, read to their end exactly 0; empty frames 0
+  frames built 1 (0 did not fit), at most 1319 bytes; building took 0 us on average, at most 0
+  frames a second (from the third second on, 1 s): 0 to 0, 0.0 on average
+  markers: none
+the probe (an 8K C64 cartridge, $D030): no answer, 1000 ms after the reset; ROM reads 0
+the Sidekick64's menu: SD:kernel_sk64.img, 741792 bytes: starting it
+
+=== SKGAME 4.1 (2026-12-16), the client at 2 MHz; MENU first
+kernel started, SD card ok
+run 1, MENU: 3.000 s until no ROM read: a C64, or a C128 in C64 mode
+  ROM reads 0 (+0 in the other half)
+  stream reads 0; in the other half 0, of which 0 alone (an access of their own)
+  $DExx writes 0 (+0 seen in the other half), reads 0  $DFxx writes 0
+  frames sent 0, read to their end exactly 0; empty frames 0
+  frames built 1 (0 did not fit), at most 1319 bytes; building took 0 us on average, at most 0
+  frames a second (from the third second on, 1 s): 0 to 0, 0.0 on average
+  markers: none
+the probe (an 8K C64 cartridge, $D030): no answer, 1000 ms after the reset; ROM reads 0
+the Sidekick64's menu: SD:kernel_sk64.img, 741792 bytes: starting it
+
+=== SKGAME 4.1 (2026-12-16), the client at 2 MHz; MENU first
+kernel started, SD card ok
+run 1, MENU: 3.000 s until no ROM read: a C64, or a C128 in C64 mode
+  ROM reads 0 (+0 in the other half)
+  stream reads 0; in the other half 0, of which 0 alone (an access of their own)
+  $DExx writes 0 (+0 seen in the other half), reads 0  $DFxx writes 0
+  frames sent 0, read to their end exactly 0; empty frames 0
+  frames built 1 (0 did not fit), at most 1319 bytes; building took 0 us on average, at most 0
+  frames a second (from the third second on, 1 s): 0 to 0, 0.0 on average
+  markers: none
+the probe (an 8K C64 cartridge, $D030): no answer, 1000 ms after the reset; ROM reads 0
+the Sidekick64's menu: SD:kernel_sk64.img, 741792 bytes: starting it
+
+=== SKGAME 4.1 (2026-12-16), the client at 2 MHz; MENU first
+kernel started, SD card ok
+
+=== SKGAME 4.1 (2026-12-16), the client at 2 MHz; MENU first
+kernel started, SD card ok
+run 1, MENU: 23.671 s until a choice
+  chosen: RINGRUNNER
+  ROM reads 16555 (+0 in the other half), the first 6 ms after the reset
+  stream reads 138616; in the other half 128756, of which 0 alone (an access of their own)
+  $DExx writes 274235 (+97465 seen in the other half), reads 0  $DFxx writes 0
+  frames sent 137114, read to their end exactly 137113; empty frames 0
+  frames built 137115 (0 did not fit), at most 1319 bytes; building took 82 us on average, at most 94
+  frames a second (from the third second on, 21 s): 5911 to 6349, 6326.1 on average
+  markers: B1 B2 [copy: 0 wrong] B3 C1 C2
+run 2, RINGRUNNER: 81.175 s until the reset
+  ROM reads 16553 (+0 in the other half), the first 7 ms after the reset
+  stream reads 7104653; in the other half 3232321, of which 0 alone (an access of their own)
+  $DExx writes 7444 (+3495 seen in the other half), reads 0  $DFxx writes 0
+  frames sent 3719, read to their end exactly 3718; empty frames 0
+  frames built 3720 (0 did not fit), at most 4302 bytes; building took 1527 us on average, at most 5549
+  frames a second (from the third second on, 79 s): 32 to 51, 46.9 on average
+  the VDC's frame 20.020 ms (blanks seen 41); gates given again 1497331; frames a field later (too much for one) 190, still too much 76
+  game steps 15840; frames with the stick moved 2613, keys seen 00, frames driven by the pilot 786
+  the race: state 2, lap 2, place 1, best lap 23845 ms, bands on
+  markers: B1 B2 [copy: 0 wrong] B3 C1 C2
+(70 short resets with nothing on the bus)
+run 3, RINGRUNNER: 4.663 s until the reset
+  ROM reads 16556 (+0 in the other half), the first 15 ms after the reset
+  stream reads 228938; in the other half 107126, of which 0 alone (an access of their own)
+  $DExx writes 210 (+86 seen in the other half), reads 0  $DFxx writes 0
+  frames sent 102, read to their end exactly 101; empty frames 0
+  frames built 103 (0 did not fit), at most 4302 bytes; building took 1973 us on average, at most 5527
+  frames a second (from the third second on, 2 s): 33 to 37, 35.0 on average
+  the VDC's frame 20.020 ms (blanks seen 4); gates given again 47515; frames a field later (too much for one) 16, still too much 5
+  game steps 536; frames with the stick moved 0, keys seen 00, frames driven by the pilot 102
+  the race: state 0, lap 0, place 5, best lap -1 ms, bands on
+  markers: B1 B2 [copy: 0 wrong] B3 C1 C2
+(13 short resets with nothing on the bus)
+run 4, RINGRUNNER: 3.953 s until the button (back to the menu)
+  ROM reads 16554 (+0 in the other half), the first 13 ms after the reset
+  stream reads 166610; in the other half 80273, of which 0 alone (an access of their own)
+  $DExx writes 140 (+67 seen in the other half), reads 0  $DFxx writes 0
+  frames sent 67, read to their end exactly 66; empty frames 0
+  frames built 68 (0 did not fit), at most 4302 bytes; building took 2050 us on average, at most 5560
+  frames a second (from the third second on, 1 s): 32 to 32, 32.0 on average
+  the VDC's frame 20.021 ms (blanks seen 4); gates given again 35861; frames a field later (too much for one) 13, still too much 4
+  game steps 390; frames with the stick moved 0, keys seen 00, frames driven by the pilot 67
+  the race: state 0, lap 0, place 5, best lap -1 ms, bands on
+  markers: B1 B2 [copy: 0 wrong] B3 C1 C2
+run 5, MENU: 15.920 s until a choice
+  chosen: VDC3D
+  ROM reads 16556 (+0 in the other half), the first 7 ms after the reset
+  stream reads 219103; in the other half 88794, of which 0 alone (an access of their own)
+  $DExx writes 151773 (+54250 seen in the other half), reads 0  $DFxx writes 0
+  frames sent 75883, read to their end exactly 75882; empty frames 0
+  frames built 75884 (0 did not fit), at most 1248 bytes; building took 83 us on average, at most 90
+  frames a second (from the third second on, 13 s): 1 to 6349, 5387.7 on average
+  markers: B1 B2 [copy: 0 wrong] B3 C1 C2
+
+=== SKGAME 4.1 (2026-12-16), the client at 2 MHz; MENU first
+kernel started, SD card ok
+run 1, MENU: 6.282 s until a choice
+  chosen: the Sidekick64's menu
+  ROM reads 16552 (+0 in the other half), the first 6 ms after the reset
+  stream reads 28148; in the other half 25658, of which 0 alone (an access of their own)
+  $DExx writes 53485 (+18720 seen in the other half), reads 0  $DFxx writes 0
+  frames sent 26739, read to their end exactly 26738; empty frames 0
+  frames built 26740 (0 did not fit), at most 1319 bytes; building took 84 us on average, at most 93
+  frames a second (from the third second on, 4 s): 5910 to 6348, 6236.5 on average
+  markers: B1 B2 [copy: 0 wrong] B3 C1 C2
+the Sidekick64's menu: SD:kernel_sk64.img, 741792 bytes: starting it
+
+=== SKGAME 4.1 (2026-12-16), the client at 2 MHz; MENU first
+kernel started, SD card ok
+
+=== SKGAME 4.1 (2026-12-16), the client at 2 MHz; MENU first
+kernel started, SD card ok
+run 1, MENU: 7.984 s until a choice
+  chosen: RINGRUNNER
+  ROM reads 16556 (+0 in the other half), the first 6 ms after the reset
+  stream reads 37576; in the other half 34544, of which 0 alone (an access of their own)
+  $DExx writes 72379 (+25719 seen in the other half), reads 0  $DFxx writes 0
+  frames sent 36186, read to their end exactly 36185; empty frames 0
+  frames built 36187 (0 did not fit), at most 1319 bytes; building took 83 us on average, at most 94
+  frames a second (from the third second on, 5 s): 4546 to 6349, 5986.6 on average
+  markers: B1 B2 [copy: 0 wrong] B3 C1 C2
+
+=== SKGAME 4.1 (2026-12-16), the client at 2 MHz; MENU first
+kernel started, SD card ok
+run 1, MENU: 13.764 s until a choice
+  chosen: RINGRUNNER
+  ROM reads 16563 (+0 in the other half), the first 6 ms after the reset
+  stream reads 74266; in the other half 68590, of which 0 alone (an access of their own)
+  $DExx writes 145739 (+51694 seen in the other half), reads 0  $DFxx writes 0
+  frames sent 72866, read to their end exactly 72865; empty frames 0
+  frames built 72867 (0 did not fit), at most 1319 bytes; building took 83 us on average, at most 94
+  frames a second (from the third second on, 11 s): 4543 to 6349, 6183.1 on average
+  markers: B1 B2 [copy: 0 wrong] B3 C1 C2
+run 2, RINGRUNNER: 573.467 s until the reset
+  ROM reads 16555 (+0 in the other half), the first 7 ms after the reset
+  stream reads 52056926; in the other half 24003233, of which 0 alone (an access of their own)
+  $DExx writes 50610 (+23638 seen in the other half), reads 0  $DFxx writes 0
+  frames sent 25286, read to their end exactly 25285; empty frames 16
+  frames built 25287 (0 did not fit), at most 4302 bytes; building took 1701 us on average, at most 5545
+  frames a second (from the third second on, 571 s): 18 to 51, 44.2 on average
+  the VDC's frame 20.101 ms (blanks seen 256); gates given again 11500259; frames a field later (too much for one) 1278, still too much 271
+  game steps 113386; frames with the stick moved 0, keys seen 80, frames driven by the pilot 25066
+  the race: state 0, lap 20, place 4, best lap -1 ms, bands on
+  markers: B1 B2 [copy: 0 wrong] B3 C1 C2
+(73 short resets with nothing on the bus)
+run 3, RINGRUNNER: 10.711 s until the button (back to the menu)
+  ROM reads 16558 (+0 in the other half), the first 14 ms after the reset
+  stream reads 756930; in the other half 347858, of which 0 alone (an access of their own)
+  $DExx writes 718 (+332 seen in the other half), reads 0  $DFxx writes 0
+  frames sent 356, read to their end exactly 355; empty frames 0
+  frames built 357 (0 did not fit), at most 4302 bytes; building took 1904 us on average, at most 5560
+  frames a second (from the third second on, 8 s): 24 to 49, 40.5 on average
+  the VDC's frame 20.020 ms (blanks seen 7); gates given again 157936; frames a field later (too much for one) 51, still too much 19
+  game steps 1706; frames with the stick moved 0, keys seen 00, frames driven by the pilot 356
+  the race: state 0, lap 0, place 5, best lap -1 ms, bands on
+  markers: B1 B2 [copy: 0 wrong] B3 C1 C2
+run 4, MENU: 21.167 s until a choice
+  chosen: STARWAKE
+  ROM reads 16555 (+0 in the other half), the first 7 ms after the reset
+  stream reads 705660; in the other half 140317, of which 0 alone (an access of their own)
+  $DExx writes 132171 (+47247 seen in the other half), reads 0  $DFxx writes 0
+  frames sent 66082, read to their end exactly 66081; empty frames 0
+  frames built 66083 (0 did not fit), at most 1248 bytes; building took 83 us on average, at most 90
+  frames a second (from the third second on, 19 s): 0 to 6349, 3422.1 on average
+  markers: B1 B2 [copy: 0 wrong] B3 C1 C2
+run 5, STARWAKE: 10.601 s until the reset
+  ROM reads 16558 (+0 in the other half), the first 7 ms after the reset
+  stream reads 213628; in the other half 24806, of which 0 alone (an access of their own)
+  $DExx writes 8 (+1 seen in the other half), reads 0  $DFxx writes 0
+  frames sent 1, read to their end exactly 0; empty frames 0
+  frames built 2 (0 did not fit), at most 4780 bytes; building took 196 us on average, at most 393
+  frames a second (from the third second on, 8 s): 0 to 1, 0.1 on average
+  game steps 2; frames with the stick moved 0, keys seen 00, frames flown by the pilot 1
+  the game: kills 0, energy 100, speed 4; view filled
+  markers: B1 B2 [copy: 0 wrong] B3 C1 C2
+
+=== SKGAME 4.1 (2026-12-16), the client at 2 MHz; MENU first
+kernel started, SD card ok
+run 1, MENU: 5.708 s until a choice
+  chosen: STARWAKE
+  ROM reads 16561 (+0 in the other half), the first 6 ms after the reset
+  stream reads 23096; in the other half 20950, of which 0 alone (an access of their own)
+  $DExx writes 43447 (+15059 seen in the other half), reads 0  $DFxx writes 0
+  frames sent 21720, read to their end exactly 21719; empty frames 0
+  frames built 21721 (0 did not fit), at most 1319 bytes; building took 84 us on average, at most 94
+  frames a second (from the third second on, 3 s): 4538 to 6349, 5741.6 on average
+  markers: B1 B2 [copy: 0 wrong] B3 C1 C2

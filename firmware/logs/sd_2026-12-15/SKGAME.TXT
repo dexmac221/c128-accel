@@ -1,0 +1,103 @@
+
+=== SKGAME 3 (2026-12-13), the client at 2 MHz; MENU first
+kernel started, SD card ok
+run 1, MENU: 5.675 s until the reset
+  ROM reads 0 (+0 in the other half)
+  stream reads 1; in the other half 0, of which 0 alone (an access of their own)
+  $DExx writes 0 (+0 seen in the other half), reads 0  $DFxx writes 0
+  frames sent 0, read to their end exactly 0; empty frames 0
+  frames built 1 (0 did not fit), at most 1244 bytes; building took 0 us on average, at most 0
+  frames a second (from the third second on, 3 s): 0 to 0, 0.0 on average
+  markers: none
+
+=== SKGAME 3 (2026-12-13), the client at 2 MHz; MENU first
+kernel started, SD card ok
+
+=== SKGAME 3 (2026-12-13), the client at 2 MHz; MENU first
+kernel started, SD card ok
+run 1, MENU: 38.610 s until a choice
+  chosen: STARWAKE
+  ROM reads 16552 (+0 in the other half)
+  stream reads 228792; in the other half 35040, of which 0 alone (an access of their own)
+  $DExx writes 454671 (+225518 seen in the other half), reads 0  $DFxx writes 0
+  frames sent 227332, read to their end exactly 227331; empty frames 0
+  frames built 227333 (0 did not fit), at most 1244 bytes; building took 77 us on average, at most 88
+  frames a second (from the third second on, 36 s): 4699 to 6254, 6208.7 on average
+  markers: B1 B2 [copy: 0 wrong] B3 C1 C2
+run 2, STARWAKE: 14.699 s until the reset
+  ROM reads 16557 (+0 in the other half)
+  stream reads 136629; in the other half 27621, of which 0 alone (an access of their own)
+  $DExx writes 1130 (+505 seen in the other half), reads 0  $DFxx writes 0
+  frames sent 562, read to their end exactly 561; empty frames 0
+  frames built 563 (0 did not fit), at most 4780 bytes; building took 309 us on average, at most 386
+  frames a second (from the third second on, 12 s): 28 to 46, 44.2 on average
+  game steps 105; frames with the stick moved 0, keys seen 00, frames flown by the pilot 562
+  the game: kills 1, energy 87, speed 4; view filled
+  markers: B1 B2 [copy: 0 wrong] B3 C1 C2
+(72 short resets with nothing on the bus)
+run 3, STARWAKE: 81.563 s until the reset
+  ROM reads 16561 (+0 in the other half)
+  stream reads 883882; in the other half 155199, of which 0 alone (an access of their own)
+  $DExx writes 7232 (+3271 seen in the other half), reads 0  $DFxx writes 0
+  frames sent 3613, read to their end exactly 3612; empty frames 0
+  frames built 3614 (0 did not fit), at most 4780 bytes; building took 285 us on average, at most 451
+  frames a second (from the third second on, 79 s): 21 to 50, 45.3 on average
+  game steps 662; frames with the stick moved 0, keys seen 00, frames flown by the pilot 3613
+  the game: kills 6, energy 97, speed 4; view filled
+  markers: B1 B2 [copy: 0 wrong] B3 C1 C2
+(72 short resets with nothing on the bus)
+run 4, STARWAKE: 5.188 s until the reset
+  ROM reads 16552 (+0 in the other half)
+  stream reads 27805; in the other half 6380, of which 0 alone (an access of their own)
+  $DExx writes 258 (+111 seen in the other half), reads 0  $DFxx writes 0
+  frames sent 126, read to their end exactly 125; empty frames 0
+  frames built 127 (0 did not fit), at most 4780 bytes; building took 308 us on average, at most 381
+  frames a second (from the third second on, 3 s): 27 to 46, 39.6 on average
+  game steps 26; frames with the stick moved 0, keys seen 00, frames flown by the pilot 126
+  the game: kills 0, energy 94, speed 4; view filled
+  markers: B1 B2 [copy: 0 wrong] B3 C1 C2
+(14 short resets with nothing on the bus)
+run 5, STARWAKE: 5.251 s until the button (back to the menu)
+  ROM reads 16550 (+0 in the other half)
+  stream reads 28072; in the other half 6345, of which 0 alone (an access of their own)
+  $DExx writes 264 (+107 seen in the other half), reads 0  $DFxx writes 0
+  frames sent 129, read to their end exactly 128; empty frames 0
+  frames built 130 (0 did not fit), at most 4780 bytes; building took 308 us on average, at most 379
+  frames a second (from the third second on, 3 s): 27 to 46, 39.6 on average
+  game steps 26; frames with the stick moved 0, keys seen 00, frames flown by the pilot 129
+  the game: kills 0, energy 94, speed 4; view filled
+  markers: B1 B2 [copy: 0 wrong] B3 C1 C2
+run 6, MENU: 9.928 s until a choice
+  chosen: the Sidekick64's menu
+  ROM reads 16549 (+0 in the other half)
+  stream reads 49007; in the other half 8007, of which 0 alone (an access of their own)
+  $DExx writes 95615 (+47429 seen in the other half), reads 0  $DFxx writes 0
+  frames sent 47804, read to their end exactly 47803; empty frames 0
+  frames built 47805 (0 did not fit), at most 1172 bytes; building took 76 us on average, at most 84
+  frames a second (from the third second on, 7 s): 4489 to 6253, 6000.1 on average
+  markers: B1 B2 [copy: 0 wrong] B3 C1 C2
+the Sidekick64's menu: SD:kernel_sk64.img, 741792 bytes: starting it
+
+=== SKGAME 3 (2026-12-13), the client at 2 MHz; MENU first
+kernel started, SD card ok
+run 1, MENU: 7.874 s until a choice
+  chosen: VDC3D
+  ROM reads 16555 (+0 in the other half)
+  stream reads 36331; in the other half 6176, of which 0 alone (an access of their own)
+  $DExx writes 70085 (+34755 seen in the other half), reads 0  $DFxx writes 0
+  frames sent 35039, read to their end exactly 35038; empty frames 0
+  frames built 35040 (0 did not fit), at most 1244 bytes; building took 79 us on average, at most 87
+  frames a second (from the third second on, 5 s): 4566 to 6252, 5914.8 on average
+  markers: B1 B2 [copy: 0 wrong] B3 C1 C2
+
+=== SKGAME 3 (2026-12-13), the client at 2 MHz; MENU first
+kernel started, SD card ok
+run 1, MENU: 14.279 s until a choice
+  chosen: STARWAKE
+  ROM reads 16556 (+0 in the other half)
+  stream reads 76397; in the other half 12159, of which 0 alone (an access of their own)
+  $DExx writes 150145 (+74456 seen in the other half), reads 0  $DFxx writes 0
+  frames sent 75069, read to their end exactly 75068; empty frames 0
+  frames built 75070 (0 did not fit), at most 1244 bytes; building took 79 us on average, at most 88
+  frames a second (from the third second on, 12 s): 4544 to 6253, 6110.0 on average
+  markers: B1 B2 [copy: 0 wrong] B3 C1 C2

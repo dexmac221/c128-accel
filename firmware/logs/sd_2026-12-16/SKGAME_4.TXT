@@ -1,0 +1,46 @@
+
+=== SKGAME 4 (2026-12-15), the client at 2 MHz; MENU first
+kernel started, SD card ok
+run 1, MENU: 3.000 s until no ROM read: a C64, or a C128 in C64 mode (the Sidekick64's menu next)
+  ROM reads 0 (+0 in the other half)
+  stream reads 0; in the other half 0, of which 0 alone (an access of their own)
+  $DExx writes 0 (+0 seen in the other half), reads 0  $DFxx writes 0
+  frames sent 0, read to their end exactly 0; empty frames 0
+  frames built 1 (0 did not fit), at most 1319 bytes; building took 0 us on average, at most 0
+  frames a second (from the third second on, 1 s): 0 to 0, 0.0 on average
+  markers: none
+the Sidekick64's menu: SD:kernel_sk64.img, 741792 bytes: starting it
+
+=== SKGAME 4 (2026-12-15), the client at 2 MHz; MENU first
+kernel started, SD card ok
+run 1, MENU: 3.000 s until no ROM read: a C64, or a C128 in C64 mode (the Sidekick64's menu next)
+  ROM reads 0 (+0 in the other half)
+  stream reads 0; in the other half 0, of which 0 alone (an access of their own)
+  $DExx writes 0 (+0 seen in the other half), reads 0  $DFxx writes 0
+  frames sent 0, read to their end exactly 0; empty frames 0
+  frames built 1 (0 did not fit), at most 1319 bytes; building took 0 us on average, at most 0
+  frames a second (from the third second on, 1 s): 0 to 0, 0.0 on average
+  markers: none
+the Sidekick64's menu: SD:kernel_sk64.img, 741792 bytes: starting it
+
+=== SKGAME 4 (2026-12-15), the client at 2 MHz; MENU first
+kernel started, SD card ok
+run 1, MENU: 3.000 s until no ROM read: a C64, or a C128 in C64 mode (the Sidekick64's menu next)
+  ROM reads 0 (+0 in the other half)
+  stream reads 0; in the other half 0, of which 0 alone (an access of their own)
+  $DExx writes 0 (+0 seen in the other half), reads 0  $DFxx writes 0
+  frames sent 0, read to their end exactly 0; empty frames 0
+  frames built 1 (0 did not fit), at most 1319 bytes; building took 0 us on average, at most 0
+  markers: none
+the Sidekick64's menu: SD:kernel_sk64.img, 741792 bytes: starting it
+
+=== SKGAME 4 (2026-12-15), the client at 2 MHz; MENU first
+kernel started, SD card ok
+run 1, MENU: 3.000 s until no ROM read: a C64, or a C128 in C64 mode (the Sidekick64's menu next)
+  ROM reads 0 (+0 in the other half)
+  stream reads 0; in the other half 0, of which 0 alone (an access of their own)
+  $DExx writes 0 (+0 seen in the other half), reads 0  $DFxx writes 0
+  frames sent 0, read to their end exactly 0; empty frames 0
+  frames built 1 (0 did not fit), at most 1319 bytes; building took 0 us on average, at most 0
+  markers: none
+the Sidekick64's menu: SD:kernel_sk64.img, 741792 bytes: starting it

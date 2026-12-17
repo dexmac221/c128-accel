@@ -1,0 +1,3 @@
+
+=== SKSTREAM diag 2 (2026-12-13), the client at 2 MHz, 1501 frames
+kernel started, SD card ok

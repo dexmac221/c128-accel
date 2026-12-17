@@ -5,7 +5,7 @@
  Raspberry Pi plays back a recorded STARWAKE flight as the stream the C128
  client reads from $DF00 (see kernel_stream.cpp).
 
- Private test firmware. It is derived from Sidekick64's kernel_georam and
+ It is derived from Sidekick64's kernel_georam and
  kernel_cart128 (Sidekick64, Copyright (c) 2019-2022 Carsten Dachsbacher
  <frenetic@dachsbacher.de>), which are under the GNU General Public License
  version 3, and so is this file.
@@ -56,7 +56,8 @@ public:
 	#endif
 		m_Timer( &m_Interrupt ),
 		m_Logger( m_Options.GetLogLevel(), &m_Timer ),
-		m_InputPin( PHI2, GPIOModeInput, &m_Interrupt )
+		m_InputPin( PHI2, GPIOModeInput, &m_Interrupt ),
+		m_EMMC( &m_Interrupt, &m_Timer, 0 )
 	{
 	}
 
@@ -68,10 +69,14 @@ public:
 	{
 		STANDARD_SETUP_TIMER_INTERRUPT_CYCLECOUNTER_GPIO
 		logger = &m_Logger;
+		// the SD card, for the log (SD:SKSTREAM.TXT)
+		sdOK = bOK && m_EMMC.Initialize();
 		return bOK;
 	}
 
 	void Run( void );
+
+	boolean sdOK = FALSE;
 
 private:
 	static void FIQHandler( void *pParam );
@@ -89,6 +94,7 @@ private:
 	CLogger				m_Logger;
 	CScheduler			m_Scheduler;
 	CGPIOPinFIQ			m_InputPin;
+	CEMMCDevice			m_EMMC;
 };
 
 #endif

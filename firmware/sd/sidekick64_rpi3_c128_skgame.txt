@@ -1,0 +1,12 @@
+arm_64bit=1
+armstub=no-prefetch.bin
+hdmi_group=1
+hdmi_mode=17
+initial_turbo=2
+force_turbo=1
+kernel=kernel_skgame.img
+# as sidekick64_rpi3_c128.txt (the C128 profile), with SKGAME 4.3 as the kernel: 1 VDC3D, 2 STARWAKE, 3 RINGRUNNER, 4 Sidekick64 menu (kernel_sk64.img); Sidekick menu by itself after 20 s or in a C64
+arm_freq=1500
+core_freq=600
+sdram_freq=550
+over_voltage=2

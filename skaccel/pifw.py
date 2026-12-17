@@ -10,7 +10,8 @@ C128 reads one byte at a time from $DF00 and copies to the VDC
 The stream:
   $00          end of the frame
   $01-$7F n    n bytes follow, written at the VDC's address (which runs on)
-  $80-$FC c    a block fill of c - $7E bytes (2-126); the value follows
+  $80-$FB c    a block fill of c - $7E bytes (2-125); the value follows
+  $FC          wait for the start of the next vertical blank
   $FD lo       set the low byte of the VDC's address (the high one stays)
   $FE hi lo    set the VDC's address
   $FF reg val  write a VDC register
@@ -200,7 +201,7 @@ class StarwakePi:
             lit = []
             while k < len(data):
                 run = 1
-                while k + run < len(data) and data[k + run] == data[k] and run < 126:
+                while k + run < len(data) and data[k + run] == data[k] and run < 125:
                     run += 1
                 if run >= self.min_fill:
                     self._lit(out, lit, st)

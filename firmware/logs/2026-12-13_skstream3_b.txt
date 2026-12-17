@@ -1,0 +1,18 @@
+
+=== SKSTREAM 3 (2026-12-13), the client at 2 MHz, 1501 frames
+kernel started, SD card ok
+run 1: 69.095 s until the reset
+  ROM reads 16550 (+0 in the other half)
+  stream reads 861036; in the other half 262043, of which 0 alone (an access of their own)
+  $DExx writes 5804 (+339 seen in the other half), reads 0  $DFxx writes 0
+  frames asked 2899, read to their end exactly 2898, last frame 1398
+  markers: B1 B2 [copy: 0 wrong] B3 C1 C2
+  frames a second (from the third second on, 67 s): 18 to 47, 43.2 on average
+(78 short resets with nothing on the bus)
+run 2: 72.109 s until the reset
+  ROM reads 16554 (+0 in the other half)
+  stream reads 905883; in the other half 274570, of which 0 alone (an access of their own)
+  $DExx writes 6080 (+365 seen in the other half), reads 0  $DFxx writes 0
+  frames asked 3037, read to their end exactly 3036, last frame 36
+  markers: B1 B2 [copy: 0 wrong] B3 C1 C2
+  frames a second (from the third second on, 70 s): 18 to 47, 43.3 on average

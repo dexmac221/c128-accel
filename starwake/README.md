@@ -3,7 +3,7 @@
 <img src="starwake_demo.gif" alt="STARWAKE: the 3D window framed by the ship's and the system's panels and a console; a fight near the station" width="640">
 
 The first steps of a space game in the C128's 80-column mode, built on the
-[VDCWIRE](../vdcwire) wireframe engine. You fly with the joystick among
+[VDCWIRE](https://github.com/dexmac221/C64AIToolChain/tree/main/vdcwire) wireframe engine. You fly with the joystick among
 original ships, a rock, and an octagonal station with a docking slot, and
 you fight: two of the ships hunt you and fire when they have you ahead.
 Docking and trading are still to come.

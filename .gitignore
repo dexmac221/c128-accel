@@ -8,3 +8,8 @@ __pycache__/
 *.png
 firmware/deps/
 firmware/build/
+# kernels kept only as local backups, test variants, the retired SKMAZE 1
+firmware/logs/**/*.img
+firmware/sd/kernel_skgame_*.img
+firmware/sd/kernel_skmaze.img
+firmware/sd/sidekick64_rpi3_c128_skmaze.txt

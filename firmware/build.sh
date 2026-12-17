@@ -14,12 +14,13 @@ mkdir -p build sd
 IMG=kernel_skstream.img
 MHZ2=1
 [ "${SLOW:-0}" = 1 ] && { IMG=kernel_skstream_1mhz.img; MHZ2=0; }
-ca65 -D ROM=1 -D DEFMODE=2 -D MHZ2=$MHZ2 -o build/client_rom.o ../skaccel/client.s
+ca65 -D ROM=1 -D DEFMODE=2 -D MHZ2=$MHZ2 -D MARKERS=1 -o build/client_rom.o ../skaccel/client.s
 ld65 -C rom/client_rom.cfg -o build/client_rom.bin build/client_rom.o
 ca65 --bin-include-dir build -o build/boot.o rom/boot.s
 ld65 -C rom/rom.cfg -o build/boot.bin build/boot.o
 python3 tools/mkdata.py build/boot.bin build/skstream_data.h "${FRAMES:-1500}" $C
-cp src/kernel_stream.cpp src/kernel_stream.h build/skstream_data.h $D/
+echo "#define SK_MHZ2 $MHZ2" > build/skstream_cfg.h
+cp src/kernel_stream.cpp src/kernel_stream.h build/skstream_data.h build/skstream_cfg.h $D/
 make -C $D kernel=stream -j8 > build/make.log 2>&1 || { tail -20 build/make.log; exit 1; }
 cp $D/kernel8.img sd/$IMG
 ls -l sd/$IMG
