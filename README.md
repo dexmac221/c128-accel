@@ -12,6 +12,9 @@ game and draws each frame. The C128 runs a client of about 500 bytes that copies
 changed bytes to the VDC, the 8563 chip behind the 80-column screen. The
 8502 does no game work at all; it only carries bytes.
 
+STARWAKE and VDC3D also run without the Pi, on a stock C128: see
+[Without the Pi](#without-the-pi-the-native-versions).
+
 Three games run this way, all original:
 
 - **STARWAKE**: space combat with filled, lit ships in a cockpit window.
@@ -36,7 +39,7 @@ when a run ends with a reset. All of these logs are in `firmware/logs/`.
 |---|---|---|
 | STARWAKE, filled ships (the test pilot flying) | 45.3 on average over 79 s (21 to 50) | about 8 in a fight (wireframe, C128 model) |
 | RINGRUNNER | 46.9 on average over 79 s (32 to 51); 44.2 over a 573 s run | — |
-| VDC3D | played, "fluid"; no logged run yet | 10 to 13 in x128 |
+| VDC3D | played, "fluid"; no logged run yet | 8 to 10 on a real C128; 10 to 13 in x128 |
 
 In those runs the C128 read every frame to its exact end, with no byte
 lost or read twice on the bus. The only exception was the last frame of
@@ -94,6 +97,45 @@ always does after 3 s. To go back to the stock Sidekick, put the
   on the title screen.
 - **VDC3D**: stick or `W`/`S`, `A`/`D`, `Q`/`E` to strafe, `SPACE` or
   fire to shoot, `F3` the floor.
+
+## Without the Pi: the native versions
+
+STARWAKE and VDC3D began as 6502 games for a stock C128 at 2 MHz, and
+those versions are still here. They are slower, and STARWAKE's ships are
+wireframe, but they need nothing in the expansion port: only the C128, an
+80-column monitor and a joystick in port 2. RINGRUNNER and the Christmas
+demo exist only on the Pi.
+
+One disk holds them: `c128-vdc-native.d64`, in the release
+[Native versions](https://github.com/dexmac221/c128-accel/releases/tag/native-1).
+The release also has each program as a PRG, for an SD2IEC, a TeensyROM
+or the Sidekick64's `PRG128` folder.
+
+| Program | Start it with | On |
+|---|---|---|
+| `starwake` | `RUN"STARWAKE"` | a C128 in C128 mode |
+| `starwake64` | `LOAD"STARWAKE64",8` then `RUN` | a C128 in C64 mode, as when a Kung Fu Flash starts it |
+| `vdc3d` | `RUN"VDC3D"` | a C128 in C128 mode |
+
+How fast they are:
+
+- **VDC3D**: 8 to 10 frames a second on a real C128, 10 to 13 in VICE.
+- **STARWAKE**: about 8 in a fight in the C128 model the tests use. It
+  has run in VICE and in that model, not yet on a real C128.
+
+Controls:
+
+- **STARWAKE**: stick to fly, fire for the laser, `A`/`Z` faster or
+  slower, `F1` how frames go to the VDC, `F3` hidden lines, `SPACE`
+  pause.
+- **VDC3D**: stick or `W`/`S` and `A`/`D`, `Q`/`E` to strafe, `SPACE` or
+  fire to shoot, `F1` how frames go to the VDC, `F3` the floor. On a real
+  C128, keep `F1` on `BLANK` (the default), `WAIT` or `RUNS`. `NOWAIT`
+  and `BLANK+` write to the VDC without checking that it is ready: VICE
+  shows them right, a real 8563 does not.
+
+The sources are in [`starwake/`](starwake/) and in
+[C64AIToolChain's `vdc3d/`](https://github.com/dexmac221/C64AIToolChain/tree/main/vdc3d).
 
 ## How it works
 
